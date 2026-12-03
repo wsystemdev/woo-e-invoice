@@ -7,6 +7,12 @@ WordPress plugin that creates **XRechnung 3.0** and **EN 16931** e-invoices (UBL
 * Free for 50 invoices a month, then from €12 (shop plans: https://wsystem.dev/online-shops).
 * Free tier: 20 API calls per day per server IP, no key. Free API key: https://api.wsystem.dev/account/free-key?ref=woo-einvoice
 
+## Quickstart
+
+1. Install the plugin (WordPress.org: "W System E-Invoice", slug `w-system-e-invoice`) and activate it.
+2. Open WooCommerce > Settings > E-Invoice and fill in your seller details (name, VAT ID, address, IBAN).
+3. Complete a test order: the XML is created, validated and attached to the "Completed order" email. No key is needed for the free tier (20 API calls a day per server IP); a free key is at https://api.wsystem.dev/account/free-key?ref=woo-einvoice.
+
 ## Features
 
 - Automatic creation on order completion (or payment), manual button and order action
