@@ -93,6 +93,7 @@ class WSEI_Invoices {
 			/* translators: 1: e-invoice total, 2: order total */
 			$mismatch = sprintf( __( 'The e-invoice total (%1$s) differs from the order total (%2$s), usually by rounding. Check the tax rounding settings.', 'w-system-e-invoice' ), $totals['total_with_vat'], wc_format_decimal( $order->get_total(), 2 ) );
 		}
+		$was_valid = 'yes' === $order->get_meta( '_wsei_valid' );
 		$order->update_meta_data( '_wsei_xml', isset( $d['xml'] ) ? (string) $d['xml'] : '' );
 		$order->update_meta_data( '_wsei_valid', $valid ? 'yes' : 'no' );
 		$order->update_meta_data( '_wsei_errors', $errors );
@@ -104,6 +105,9 @@ class WSEI_Invoices {
 		$order->delete_meta_data( '_wsei_last_error' );
 		$order->save();
 		if ( $valid ) {
+			if ( ! $was_valid && class_exists( 'WSEI_Review' ) ) {
+				WSEI_Review::record_valid_invoice();
+			}
 			/* translators: %s: format name */
 			$order->add_order_note( sprintf( __( 'E-invoice (%s) created and passed validation.', 'w-system-e-invoice' ), $body['format'] ) );
 		} else {

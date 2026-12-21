@@ -398,7 +398,18 @@ msgstr "Bestellfelder für die USt-IdNr. des Kunden"
 msgid "Comma-separated order meta keys searched for the customer VAT ID (other VAT plugins)."
 msgstr "Kommagetrennte Bestell-Metaschlüssel, in denen nach der USt-IdNr. des Kunden gesucht wird (andere USt-Plugins)."
 
-#: w-system-e-invoice.php:67
-msgid "Settings"
-msgstr "Einstellungen"
+#: includes/class-wsei-review.php:185
+msgid "Enjoying W System E-Invoice? A review on WordPress.org helps other shops find it."
+msgstr "Zufrieden mit W System E-Invoice? Eine Bewertung auf WordPress.org hilft anderen Shops, es zu finden."
 
+#: includes/class-wsei-review.php:187
+msgid "Leave a review"
+msgstr "Bewertung schreiben"
+
+#: includes/class-wsei-review.php:188
+msgid "Maybe later"
+msgstr "Später"
+
+#: includes/class-wsei-review.php:189
+msgid "Don't ask again"
+msgstr "Nicht mehr fragen"

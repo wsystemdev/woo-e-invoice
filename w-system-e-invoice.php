@@ -3,7 +3,7 @@
  * Plugin Name:       W System E-Invoice for WooCommerce
  * Plugin URI:        https://wsystem.dev/woocommerce-xrechnung
  * Description:       Creates XRechnung 3.0 and EN 16931 e-invoices (UBL) for WooCommerce orders, validates them against the official rule sets, attaches them to customer emails and can send them over Peppol.
- * Version:           1.0.2
+ * Version:           1.0.3
  * Requires at least: 6.2
  * Requires PHP:      7.4
  * Author:            W System
@@ -21,7 +21,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'WSEI_VERSION', '1.0.2' );
+define( 'WSEI_VERSION', '1.0.3' );
 define( 'WSEI_FILE', __FILE__ );
 define( 'WSEI_DIR', plugin_dir_path( __FILE__ ) );
 
@@ -30,6 +30,7 @@ require_once WSEI_DIR . 'includes/class-wsei-mapper.php';
 require_once WSEI_DIR . 'includes/class-wsei-settings.php';
 require_once WSEI_DIR . 'includes/class-wsei-invoices.php';
 require_once WSEI_DIR . 'includes/class-wsei-admin.php';
+require_once WSEI_DIR . 'includes/class-wsei-review.php';
 
 add_action(
 	'before_woocommerce_init',
@@ -50,6 +51,7 @@ add_action(
 		WSEI_Settings::init();
 		WSEI_Invoices::init();
 		WSEI_Admin::init();
+		WSEI_Review::init();
 	}
 );
 

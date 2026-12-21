@@ -398,4 +398,19 @@ msgstr ""
 
 #: w-system-e-invoice.php:67
 msgid "Settings"
+
+#: includes/class-wsei-review.php:185
+msgid "Enjoying W System E-Invoice? A review on WordPress.org helps other shops find it."
+msgstr ""
+
+#: includes/class-wsei-review.php:187
+msgid "Leave a review"
+msgstr ""
+
+#: includes/class-wsei-review.php:188
+msgid "Maybe later"
+msgstr ""
+
+#: includes/class-wsei-review.php:189
+msgid "Don't ask again"
 msgstr ""
